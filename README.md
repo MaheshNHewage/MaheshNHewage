@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/mahesh.jpg" width="180" alt="Mahesh Hewage" />
+<img src="./assets/mahesh.jpg" width="320" alt="Mahesh Hewage" />
 
 # Mahesh Hewage
 
