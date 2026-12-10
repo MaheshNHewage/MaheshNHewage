@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Mahesh Hewage 👋
 
-<!--
-**MaheshNHewage/MaheshNHewage** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Senior Software Engineer | Java | Python | AI / LLM
 
-Here are some ideas to get you started:
+I’m a Software Engineer based in the Denver Tech Center, focused on building reliable backend systems, scalable applications, and practical AI-powered products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+- Java · Spring Boot · REST APIs
+- Python · Backend Automation
+- React · Responsive Interfaces
+- AWS · Cloud Applications
+- AI / LLM Applications
+
+## Featured work
+
+- Backend services and API platforms
+- Scalable Java and Python systems
+- AI-assisted application workflows
+- Full-stack portfolio and product experiences
+
+## Connect with me
+
+- Website: [hewage.dev](https://hewage.dev/)
+- LinkedIn: [linkedin.com/in/maheshhewage](https://www.linkedin.com/in/maheshhewage/)
+- Email: [mahesh@hewage.dev](mailto:mahesh@hewage.dev)
+
+> Building useful software with intent.
